@@ -1,1 +1,54 @@
 /* Här skrivs all din CSS */
+#container {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-areas:
+        "hd hd"
+        "nv nv"
+        "mn mn"
+        "ft ft";
+    gap: 10px;
+} 
+header {
+    display: flex;
+    align-items: center;
+    display: grid;
+    grid-area: hd;
+    min-height: 180px;
+    padding: 40px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #302044;
+    
+}
+ 
+nav {
+    grid-area: nv;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    height: auto;
+    margin: 0;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: black;
+}
+main {
+    grid-area: mn;
+    background-color: #191320;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 26px #0004;
+}
+footer {
+    grid-area: ft;
+    margin-top: 18px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background-color: #17111f;
+}
