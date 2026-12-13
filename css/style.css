@@ -144,4 +144,33 @@ body {
     background-color: #121212;
     color: white;
 }
+/*badnsida grid*/
 
+.band-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "bandintro" "members" "shows";
+    gap: 25px;
+}
+.band-intro {
+    grid-area: bandintro;
+    text-align: center;
+}
+
+.members{
+    grid-area: members;
+    display: flex;
+    justify-content: center;
+}
+.member-card{
+    background-color: #17111f;
+    width: 250px;
+    margin: 10px;
+    border-radius: 15px;
+}
+.member-card .card-image {
+    height: 450px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px 15px 0 0;
+}
