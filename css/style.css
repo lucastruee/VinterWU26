@@ -1,4 +1,8 @@
 /* Här skrivs all din CSS */
+
+
+
+
 #container {
     display: grid;
     grid-template-columns: 3fr 1fr;
@@ -8,6 +12,9 @@
         "mn mn"
         "ft ft";
     gap: 10px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px;
 } 
 header {
     display: flex;
@@ -20,8 +27,16 @@ header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background-color: #302044;
-    
+    background-color:  rgba(119, 76, 190, 1)
+}
+h1{
+    font-family: 'WeezerFont', Arial, sans-serif;
+    font-size: 80px;
+    margin: 0;
+}  
+h2 {
+    font-size: 34px;
+    margin: 0 0 12px;
 }
  
 nav {
