@@ -152,9 +152,15 @@ body {
     grid-template-areas: "bandintro" "members" "shows";
     gap: 25px;
 }
+
 .band-intro {
     grid-area: bandintro;
     text-align: center;
+}
+.band-intro h2 {
+    font-family: 'WeezerFont', sans-serif;
+    font-size: 100px;
+    font-weight: normal;
 }
 
 .members{
@@ -173,4 +179,32 @@ body {
     background-size: cover;
     background-position: center;
     border-radius: 15px 15px 0 0;
+}
+.member1 {
+    background-image: url("../img/selina.png");
+}
+.member2 {
+    background-image: url("../img/jun.png");
+}
+.member3 {
+    background-image: url("../img/hilda.png");
+}
+.member4 {
+    background-image: url(../img/emil.png);
+}
+.member-card:hover {
+    background-color: rgba(119, 76, 190, 1);
+    transform: scale(1.03);
+    transition: 0.3s;
+}
+.shows {
+    grid-area: shows;
+    padding: 25px;
+    background-color: #30243d;
+    border-radius: 15px;
+}
+
+.shows p {
+    padding: 15px;
+    border-bottom: 1px solid #774cbe;
 }
