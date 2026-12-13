@@ -1,7 +1,9 @@
 /* Här skrivs all din CSS */
 
 
-
+body {
+    font-family: Arial, sans-serif;
+}
 
 #container {
     display: grid;
@@ -17,18 +19,19 @@
     padding: 15px;
 } 
 header {
-    display: flex;
-    align-items: center;
-    display: grid;
     grid-area: hd;
-    min-height: 180px;
-    padding: 40px;
-    border-radius: 20px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    background-color:  rgba(119, 76, 190, 1)
+    justify-content: center;
+    min-height: 180px;
+    padding: 25px;
+    font-family: 'WeezerFont', sans-serif;
+    font-size: 180px;
+    border-radius: 20px;
+    background-color: rgba(119, 76, 190, 1);
+    color: rgb(0, 0, 0);
 }
+
 h1{
     font-family: 'WeezerFont', Arial, sans-serif;
     font-size: 80px;
@@ -40,17 +43,21 @@ h2 {
 }
  
 nav {
-    grid-area: nv;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 40px;
-    height: auto;
-    margin: 0;
-    padding: 10px;
-    border-radius: 10px;
-    background-color: black;
+   grid-area: nv;
+   display: flex;
+   justify-content: center;
+   gap: 40px;
+   padding: 15px;
+   border-radius: 10px;
+   background-color: black;
+
+}
+nav a{
+    color: white;
+    font-weight: bold;
+}
+nav a:hover{
+    color:#c4a7f2 ;
 }
 main {
     grid-area: mn;
@@ -67,3 +74,74 @@ footer {
     color: white;
     background-color: #17111f;
 }
+img {
+    display: block;
+    width: 100%;
+}
+.musikknappen {
+    display: inline-block;
+    background-color: rgba(119, 76, 190, 1);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.musikknappen:hover{
+    background-color:#593394;
+}
+
+/*startsida grid*/
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "hero hero"
+        "featured intro";
+    gap: 25px;
+}
+
+.hero {
+    grid-area: hero;
+    background-image: linear-gradient(
+    rgba(0, 0, 0, 0.7),
+    rgba(0, 0, 0, 0.7)
+), url("../img/WEEZER-scaled.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    padding: 40px;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.featured {
+    grid-area: featured;
+}
+
+.intro {
+    grid-area: intro;
+}
+.intro p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #dddddd;
+}
+
+.intro p:first-child {
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: #c4a7f2;
+}
+
+.intro h2 {
+    font-size: 36px;
+    margin-top: 10px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
