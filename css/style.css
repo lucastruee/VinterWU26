@@ -215,13 +215,79 @@ header a {
 
 /*msuiksida grid*/
 
-.music-grid{
+.music-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-areas: "musicintro" "purplealbum" "neonowls" ;
+    grid-template-areas:
+        "musicintro musicintro"
+        "purplealbum purpleinfo"
+        "neonowlsinfo neonowls";
     gap: 30px;
 }
-.music-intro{
+
+.music-intro {
     grid-area: musicintro;
+    text-align: center;
+}
+
+.music-intro h2 {
+    font-family: 'WeezerFont', sans-serif;
     font-size: 100px;
+    font-weight: normal;
+}
+
+.purple-album {
+    grid-area: purplealbum;
+    width: 100%;
+    border-radius: 15px;
+    align-self: start;
+}
+
+.purple-info {
+    grid-area: purpleinfo;
+    padding: 25px;
+}
+
+.purple-info h2 {
+    font-size: 40px;
+}
+
+.purple-info p {
+    line-height: 1.6;
+}
+.neonowls-album {
+    grid-area: neonowls;
+    width: 100%;
+    border-radius: 15px;
+    align-self: start;
+}
+
+.neonowls-info {
+    grid-area: neonowlsinfo;
+    padding: 25px;
+}
+.neonowls-info h2 {
+    font-size: 40px;
+}
+.neonowls-info p {
+    line-height: 1.6;
+}
+.tracklist {
+    padding-left: 25px;
+}
+.tracklist li {
+    padding: 15px;
+    background-color: #774cbe;
+    color: white;
+    padding: 15px;
+    margin-bottom:10px;
+    border-radius: 8px;
+    max-width: fit-content;
+    
+}
+.music-player {
+    width: 100%;
+    height: 250px;
+    border: none;
+    border-radius: 15px;
 }
